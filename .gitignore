@@ -1,0 +1,31 @@
+# Dependencias
+node_modules/
+
+# Compilado TypeScript
+dist/
+
+# Base de datos SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# Variables de entorno (excepto el ejemplo)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Claude Code
+.claude/
